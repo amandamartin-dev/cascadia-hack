@@ -1,0 +1,39 @@
+{
+  "type": "function",
+  "function": {
+    "name": "search_vapi_knowledge",
+    "description": "Search the curated Vapi corpus in Box and return relevant source text. Use this for any question requiring Vapi-specific knowledge.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "The caller's Vapi-specific question, preserving technical keywords, config field names, provider names, SDK names, and error text."
+        }
+      },
+      "required": [
+        "query"
+      ]
+    }
+  },
+  "server": {
+    "url": "{{SAGE_WORKER_URL}}",
+    "timeoutSeconds": 8
+  },
+  "messages": [
+    {
+      "type": "request-start",
+      "content": "I'll check the Vapi docs.",
+      "blocking": false
+    },
+    {
+      "type": "request-response-delayed",
+      "content": "Still checking the docs.",
+      "timingMilliseconds": 2200
+    },
+    {
+      "type": "request-failed",
+      "content": "I couldn't reach the Vapi corpus right now."
+    }
+  ]
+}

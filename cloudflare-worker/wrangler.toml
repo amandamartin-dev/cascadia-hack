@@ -1,0 +1,8 @@
+name = "cascadia-demo"
+main = "src/worker.js"
+compatibility_date = "2026-05-30"
+
+[vars]
+BOX_SEARCH_LIMIT = "3"
+BOX_DOWNLOAD_TOP_N = "1"
+BOX_SUBJECT_TYPE = "user"

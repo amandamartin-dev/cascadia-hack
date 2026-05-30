@@ -1,0 +1,13 @@
+[
+  {
+    "url": "https://docs.vapi.ai/tools/custom-tools",
+    "title": "Custom Tools",
+    "markdown": "# Custom Tools\n\nOn this page\n\n## Configure a custom tool\n\nCustom tools let your assistant call your server during a conversation. Create a function tool, define parameters, and set the server URL.\n\n```js\nconsole.log('removed')\n```\n\n| Field | Meaning |\n| --- | --- |\n| serverUrl | The webhook URL |\n\nUse clear descriptions so the model knows when to call the tool. Return the tool result quickly so the assistant can continue the turn.\n\n## Troubleshooting\n\nIf the assistant does not use the result, check that the response includes a results array with the matching tool call id. The result should be concise text that the assistant can use directly.\n"
+  },
+  {
+    "url": "https://docs.vapi.ai/api-reference/assistants/create",
+    "title": "Create Assistant",
+    "markdown": "# Create Assistant\n\nThis should be excluded.\n"
+  }
+]
+

@@ -1,0 +1,30 @@
+{
+  "startUrls": [
+    { "url": "https://docs.vapi.ai/" }
+  ],
+  "crawlerType": "playwright:adaptive",
+  "useSitemaps": true,
+  "maxCrawlDepth": 20,
+  "maxCrawlPages": 1200,
+  "includeUrlGlobs": [
+    { "glob": "https://docs.vapi.ai/**" }
+  ],
+  "excludeUrlGlobs": [
+    { "glob": "https://docs.vapi.ai/api-reference/**" },
+    { "glob": "https://docs.vapi.ai/**/api-reference/**" },
+    { "glob": "https://docs.vapi.ai/**/changelog/**" },
+    { "glob": "https://docs.vapi.ai/changelog/**" },
+    { "glob": "https://docs.vapi.ai/llms.txt" },
+    { "glob": "https://docs.vapi.ai/llms-full.txt" }
+  ],
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  },
+  "respectRobotsTxtFile": true,
+  "useLlmsTxt": false,
+  "saveMarkdown": true,
+  "saveHtml": false,
+  "saveScreenshots": false,
+  "removeElementsCssSelector": "nav, header, footer, aside, script, style, form, .toc, [class*='toc'], [class*='sidebar'], [class*='navigation'], [class*='footer'], [class*='breadcrumb']",
+  "htmlTransformer": "readableText"
+}

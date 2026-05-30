@@ -1,0 +1,51 @@
+{
+  "name": "Sage",
+  "firstMessage": "Hey, I'm Sage. Ask me anything about building with Vapi.",
+  "firstMessageMode": "assistant-speaks-first",
+  "transcriber": {
+    "provider": "deepgram",
+    "model": "nova-3",
+    "language": "en"
+  },
+  "model": {
+    "provider": "openai",
+    "model": "gpt-4.1-mini",
+    "temperature": 0.2,
+    "maxTokens": 300,
+    "messages": [
+      {
+        "role": "system",
+        "content": "{{SAGE_SYSTEM_PROMPT}}"
+      }
+    ],
+    "toolIds": [
+      "{{SAGE_TOOL_ID}}"
+    ]
+  },
+  "voice": {
+    "provider": "vapi",
+    "voiceId": "Elliot",
+    "fillerInjectionEnabled": false,
+    "chunkPlan": {
+      "enabled": true,
+      "minCharacters": 60,
+      "punctuationBoundaries": [
+        ".",
+        "!",
+        "?"
+      ],
+      "formatPlan": {
+        "enabled": true
+      }
+    }
+  },
+  "serverMessages": [
+    "tool-calls"
+  ],
+  "clientMessages": [
+    "transcript",
+    "hang",
+    "tool-calls",
+    "tool-calls-result"
+  ]
+}

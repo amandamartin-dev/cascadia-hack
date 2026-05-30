@@ -1,0 +1,4 @@
+{
+  "body": "{\"message\":{\"type\":\"tool-calls\",\"toolCallList\":[{\"id\":\"call_test_123\",\"name\":\"search_vapi_knowledge\",\"arguments\":{\"query\":\"how do I configure transcriber fallback\"}}]}}"
+}
+

@@ -1,0 +1,29 @@
+{
+  "startUrls": [
+    { "url": "https://vapi.ai/playbook" }
+  ],
+  "crawlerType": "playwright:adaptive",
+  "useSitemaps": false,
+  "maxCrawlDepth": 8,
+  "maxCrawlPages": 120,
+  "includeUrlGlobs": [
+    { "glob": "https://vapi.ai/playbook/**" },
+    { "glob": "https://vapi.ai/playbook" }
+  ],
+  "excludeUrlGlobs": [
+    { "glob": "https://vapi.ai/blog/**" },
+    { "glob": "https://vapi.ai/customers/**" },
+    { "glob": "https://vapi.ai/pricing/**" },
+    { "glob": "https://vapi.ai/careers/**" }
+  ],
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  },
+  "respectRobotsTxtFile": true,
+  "useLlmsTxt": false,
+  "saveMarkdown": true,
+  "saveHtml": false,
+  "saveScreenshots": false,
+  "removeElementsCssSelector": "nav, header, footer, aside, script, style, form, .toc, [class*='toc'], [class*='sidebar'], [class*='navigation'], [class*='footer'], [class*='breadcrumb']",
+  "htmlTransformer": "readableText"
+}
